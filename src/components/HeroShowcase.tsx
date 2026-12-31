@@ -446,18 +446,18 @@ export default function HeroShowcase() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
-              className="font-mono text-xs tracking-[0.22em] text-[#B8C7D9]/85 uppercase"
+              className="nx-editorial-kicker"
             >
               Aura One · Flagship Edition
             </motion.p>
 
             <h1 className="font-display mt-4 text-[clamp(2.35rem,4.9vw,4.35rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#F5F5F5]">
-              {['Experience', 'Shopping Beyond', 'Reality.'].map((line, i) => (
+              {['The shape', 'of better', 'sound.'].map((line, i) => (
                 <span key={line} className="block overflow-hidden pb-0.5">
                   <motion.span
                     className={`block ${
                       i === 2
-                        ? 'bg-gradient-to-r from-[#F5F5F5] via-[#DCE3EC] to-[#92969E] bg-clip-text text-transparent'
+                        ? 'text-[#C6A174]'
                         : ''
                     }`}
                     initial={{ opacity: 0, y: 34 }}
@@ -480,8 +480,7 @@ export default function HeroShowcase() {
               transition={{ duration: 0.6, delay: 0.36, ease: [0.16, 1, 0.3, 1] }}
               className="mt-5 max-w-[42ch] text-sm sm:text-base leading-relaxed text-[#92969E]"
             >
-              Discover extraordinary products designed for the way you live. Scroll to look inside
-              Aura One&rsquo;s acoustic architecture.
+              Scroll to inspect the acoustic design inside Aura One.
             </motion.p>
 
             <motion.div
@@ -494,9 +493,9 @@ export default function HeroShowcase() {
                 <button
                   type="button"
                   onClick={jumpToShopExperience}
-                  className="group inline-flex h-11 sm:h-12 items-center gap-2.5 rounded-full bg-[#F5F5F5] px-6 sm:px-7 text-sm font-semibold text-[#090A0C] shadow-[0_10px_28px_rgba(0,0,0,0.45)] transition-colors duration-200 hover:bg-[#B8C7D9] cursor-pointer whitespace-nowrap"
+                  className="group inline-flex h-11 sm:h-12 items-center gap-2.5 rounded-sm bg-[#F5F5F5] px-6 sm:px-7 text-sm font-semibold text-[#090A0C] shadow-[0_10px_28px_rgba(0,0,0,0.45)] transition-colors duration-200 hover:bg-[#B8C7D9] cursor-pointer whitespace-nowrap"
                 >
-                  Explore Collection
+                  Explore the edit
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
                 </button>
               </MagneticButton>
@@ -505,9 +504,9 @@ export default function HeroShowcase() {
                 <button
                   type="button"
                   onClick={() => navigateProduct('nexora-aura-one')}
-                  className="inline-flex h-11 sm:h-12 items-center gap-2 rounded-full border border-[#25282D] bg-[#111316]/90 px-6 sm:px-7 text-sm font-medium text-[#F5F5F5] transition-colors duration-200 hover:border-[#64748B] hover:bg-[#171A1F] cursor-pointer whitespace-nowrap"
+                  className="inline-flex h-11 sm:h-12 items-center gap-2 rounded-sm border border-[#25282D] bg-[#111316]/90 px-6 sm:px-7 text-sm font-medium text-[#F5F5F5] transition-colors duration-200 hover:border-[#64748B] hover:bg-[#171A1F] cursor-pointer whitespace-nowrap"
                 >
-                  Discover More
+                  Meet Aura One
                 </button>
               </MagneticButton>
             </motion.div>
@@ -531,11 +530,11 @@ export default function HeroShowcase() {
       >
         <div className="mx-auto flex max-w-[1360px] flex-col gap-3 px-5 sm:flex-row sm:items-end sm:justify-between sm:px-8">
           <div>
-            <p className="font-mono text-[11px] tracking-[0.22em] text-[#B8C7D9] uppercase">
+            <p className="nx-editorial-kicker">
               02 / Acoustic Architecture
             </p>
             <h2 className="font-display mt-1.5 text-[clamp(1.45rem,2.8vw,2.2rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-              Engineered Layer by Layer
+              Inside the acoustic build
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-mono tracking-[0.06em] text-[#92969E] uppercase">
@@ -557,16 +556,15 @@ export default function HeroShowcase() {
       >
         <div className="mx-auto flex max-w-[1360px] flex-col items-start justify-between gap-2 px-5 sm:flex-row sm:items-end sm:px-8">
           <div>
-            <p className="font-mono text-[11px] tracking-[0.22em] text-[#B8C7D9] uppercase">
+            <p className="nx-editorial-kicker">
               03 / Precision Reassembly
             </p>
             <h2 className="font-display mt-1.5 text-[clamp(1.45rem,2.8vw,2.2rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-              Tolerance-Matched to the Micron
+              Built in considered layers
             </h2>
           </div>
           <p className="max-w-[38ch] text-xs sm:text-sm text-[#92969E]">
-            Every acoustic seal, driver ring, and machined shell locks seamlessly into a unified
-            monocoque.
+            Acoustic seals, driver rings, and the machined shell come together as one considered build.
           </p>
         </div>
       </div>
@@ -583,14 +581,14 @@ export default function HeroShowcase() {
         style={{ opacity: 0, transform: 'translate3d(0, 22px, 0) scale(0.97)' }}
         className="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center px-6 text-center will-change-[opacity,transform]"
       >
-        <p className="font-mono text-[11px] tracking-[0.26em] text-[#B8C7D9]/85 uppercase">
+        <p className="nx-editorial-kicker">
           04 / Complete Collection
         </p>
         <p className="font-display mt-3 text-[clamp(1.9rem,4vw,3.1rem)] font-semibold tracking-[-0.025em] text-[#F5F5F5]">
-          The Future of Shopping.
+          Technology, considered.
         </p>
         <p className="mt-2.5 text-sm text-[#92969E]">
-          Featured pieces, new arrivals &amp; signature editions below.
+          A focused edit of audio, wearables, and everyday hardware.
         </p>
       </div>
 
