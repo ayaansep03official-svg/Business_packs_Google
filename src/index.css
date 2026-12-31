@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #090A0C;
+  --color-charcoal: #111316;
+  --color-surface: #111316;
+  --color-surface-elevated: #171A1F;
+  --color-hairline: #25282D;
+  --color-silver: #B8C7D9;
+  --color-highlight: #64748B;
+  --color-ink: #F5F5F5;
+  --color-muted: #92969E;
+}
+
+@layer base {
+  html {
+    background-color: #090A0C;
+    color: #F5F5F5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #090A0C;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Luxury obsidian atmospheric vignette with minimal silver depth */
+.nexora-hero-glow {
+  background:
+    radial-gradient(ellipse 52% 46% at 62% 48%, rgba(184, 199, 217, 0.055), rgba(100, 116, 139, 0.025) 48%, transparent 76%),
+    radial-gradient(ellipse 40% 34% at 22% 24%, rgba(100, 116, 139, 0.03), transparent 70%),
+    linear-gradient(180deg, #090A0C 0%, #0D0F12 56%, #090A0C 100%);
+}
+
+.nexora-subtle-grid {
+  background-image:
+    linear-gradient(rgba(184, 199, 217, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(184, 199, 217, 0.028) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 68% 58% at 50% 45%, black 18%, transparent 78%);
+}
+
+/* Refined obsidian glassmorphism */
+.nexora-glass {
+  background: rgba(17, 19, 22, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-color: #25282D;
+}
+
+.nexora-canvas-hud {
+  background: rgba(17, 19, 22, 0.88);
+  border: 1px solid #25282D;
+}
+
+/* Minimal monochrome scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090A0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #25282D;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

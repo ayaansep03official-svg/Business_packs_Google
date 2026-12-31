@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "The Future of Shopping. An immersive 3D luxury e-commerce storefront featuring interactive WebGL product visualization, curated tech and lifestyle collections, persistent shopping cart, wishlist, and guest checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
