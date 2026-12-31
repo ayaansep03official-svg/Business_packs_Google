@@ -46,30 +46,30 @@ export default function HomeShopSection() {
         <ScrollReveal>
           <div className="flex flex-col items-start justify-between gap-6 border-b border-[#25282D] pb-10 lg:flex-row lg:items-end">
             <div>
-              <p className="font-mono text-xs tracking-[0.22em] text-[#B8C7D9]/85 uppercase">
-                The Storefront
+              <p className="nx-editorial-kicker">
+                A considered selection
               </p>
               <h2 className="font-display mt-3 text-[clamp(2.1rem,3.8vw,3.15rem)] font-semibold leading-[1.06] tracking-[-0.025em] text-[#F5F5F5]">
-                NEXORA Collection
+                Hardware, chosen with intent.
               </h2>
               <p className="mt-3 max-w-[52ch] text-sm sm:text-base text-[#92969E]">
-                Precision audio, titanium wearables, optics, and minimalist everyday tools—crafted
-                with the same obsessive tolerances as Aura One.
+                A focused edit of listening gear, personal tech, and everyday objects. Each release earns
+                its place through material, function, and thoughtful detail.
               </p>
             </div>
             <button
               type="button"
               onClick={() => navigateShop({ category: 'all', newOnly: false })}
-              className="group inline-flex h-11 items-center gap-2 rounded-full border border-[#25282D] bg-[#111316] px-6 text-sm font-medium text-[#F5F5F5] transition-colors hover:border-[#B8C7D9]/60 hover:bg-[#171A1F] cursor-pointer whitespace-nowrap shrink-0"
+              className="group inline-flex h-11 items-center gap-2 rounded-sm border border-[#25282D] bg-[#111316] px-6 text-sm font-medium text-[#F5F5F5] transition-colors hover:border-[#B8C7D9]/60 hover:bg-[#171A1F] cursor-pointer whitespace-nowrap shrink-0"
             >
-              Browse Full Catalog
+              Browse the collection
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </button>
           </div>
         </ScrollReveal>
       </div>
 
-      {/* 1. Featured Products */}
+      {/* 1. Objects of intent */}
       <section
         id="featured"
         className="relative z-10 mx-auto w-full max-w-[1360px] px-5 py-16 sm:px-8 lg:py-20"
@@ -77,8 +77,8 @@ export default function HomeShopSection() {
         <ScrollReveal>
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs tracking-[0.2em] text-[#B8C7D9]/85 uppercase">
-                Signature Edition
+              <p className="nx-editorial-kicker">
+                The edit / 01
               </p>
               <h3 className="font-display mt-2.5 text-[clamp(1.75rem,3vw,2.45rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
                 Featured Products
@@ -116,11 +116,11 @@ export default function HomeShopSection() {
           <ScrollReveal>
             <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="font-mono text-xs tracking-[0.2em] text-[#B8C7D9]/85 uppercase">
-                  Latest Releases
+                <p className="nx-editorial-kicker">
+                  Just landed / 02
                 </p>
                 <h3 className="font-display mt-2.5 text-[clamp(1.75rem,3vw,2.45rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-                  New Arrivals
+                  Fresh from the studio
                 </h3>
               </div>
               <button
@@ -142,7 +142,7 @@ export default function HomeShopSection() {
         </div>
       </section>
 
-      {/* 4. Best Sellers */}
+      {/* 4. The favourites */}
       <section
         id="best-sellers"
         className="relative z-10 mx-auto w-full max-w-[1360px] px-5 py-20 sm:px-8 lg:py-24 border-t border-[#25282D]/70"
@@ -150,8 +150,8 @@ export default function HomeShopSection() {
         <ScrollReveal>
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs tracking-[0.2em] text-[#B8C7D9]/85 uppercase">
-                Most Coveted
+              <p className="nx-editorial-kicker">
+                Customer picks / 03
               </p>
               <h3 className="font-display mt-2.5 text-[clamp(1.75rem,3vw,2.45rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
                 Best Sellers
