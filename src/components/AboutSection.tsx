@@ -33,25 +33,23 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden border-t border-[#25282D] bg-gradient-to-b from-[#090A0C] via-[#0D0F12] to-[#090A0C]"
+      className="relative overflow-hidden border-t border-[#25282D] bg-[#0B0D10]"
     >
-      <div className="pointer-events-none absolute top-0 left-1/2 h-[320px] w-[720px] -translate-x-1/2 rounded-full bg-[#B8C7D9]/[0.025] blur-[120px]" />
-
       <div className="relative z-10 mx-auto max-w-[1360px] px-5 py-20 sm:px-8 lg:py-28">
         <ScrollReveal>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <p className="font-mono text-xs tracking-[0.2em] text-[#B8C7D9]/85 uppercase">
-                The NEXORA Standard
+              <p className="nx-editorial-kicker">
+                Studio notes
               </p>
               <h2 className="font-display mt-3 text-[clamp(2rem,3.6vw,3rem)] font-semibold leading-[1.08] tracking-[-0.025em] text-[#F5F5F5]">
-                Quietly engineered for people who notice every millimeter.
+                Technology that earns its place.
               </h2>
             </div>
             <div className="lg:col-span-5 lg:pb-1">
               <p className="text-base leading-relaxed text-[#92969E]">
-                Founded as an independent design house for audio, optics, and modern daily tools,
-                NEXORA replaces crowded retail noise with a calmer, tactile shopping experience.
+                NEXORA brings audio, optics, and everyday technology into one focused collection—less
+                retail noise, more room to compare the details.
               </p>
               <button
                 type="button"
@@ -90,7 +88,7 @@ export default function AboutSection() {
         </div>
 
         <ScrollReveal delay={0.08}>
-          <div className="mt-16 grid grid-cols-2 gap-6 rounded-2xl border border-[#25282D] bg-[#111316] p-7 sm:grid-cols-4 sm:p-9">
+          <div className="mt-16 grid grid-cols-2 gap-6 rounded-md border border-[#25282D] bg-[#111316] p-7 sm:grid-cols-4 sm:p-9">
             <div>
               <p className="font-mono tabular-nums text-2xl sm:text-3xl font-semibold text-[#F5F5F5]">
                 48 hrs
