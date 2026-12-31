@@ -68,7 +68,6 @@ export default function Footer() {
             </button>
             <p className="mt-4 max-w-[34ch] text-sm leading-relaxed text-[#92969E]">
               A considered collection of listening gear, personal tech, and useful objects.
-              
             </p>
 
             {/* Social Icons */}
