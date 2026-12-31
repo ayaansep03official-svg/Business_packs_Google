@@ -81,7 +81,7 @@ export default function HomeShopSection() {
                 The edit / 01
               </p>
               <h3 className="font-display mt-2.5 text-[clamp(1.75rem,3vw,2.45rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-                Featured Products
+                Objects of intent
               </h3>
             </div>
             <button
@@ -154,7 +154,7 @@ export default function HomeShopSection() {
                 Customer picks / 03
               </p>
               <h3 className="font-display mt-2.5 text-[clamp(1.75rem,3vw,2.45rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-                Best Sellers
+                The favourites
               </h3>
             </div>
             <button
