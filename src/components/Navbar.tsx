@@ -120,7 +120,7 @@ export default function Navbar() {
                 y="1.5"
                 width="25"
                 height="25"
-                rx="6"
+                rx="2"
                 fill="rgba(184,199,217,0.06)"
                 stroke="url(#nxLogo)"
                 strokeWidth="1.5"
@@ -210,7 +210,7 @@ export default function Navbar() {
                 transition={{ type: 'spring', stiffness: 420, damping: 18 }}
                 onClick={() => setCartOpen(true)}
                 aria-label={`Shopping cart (${cartCount} items)`}
-                className={`relative flex h-10 items-center gap-2 rounded-full border px-3.5 text-[#F5F5F5] transition-all cursor-pointer whitespace-nowrap shrink-0 ${
+                className={`relative flex h-10 items-center gap-2 rounded-sm border px-3.5 text-[#F5F5F5] transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                   cartPulseKey > 0
                     ? 'border-[#B8C7D9]/55 bg-[#171A1F] shadow-[0_8px_24px_rgba(0,0,0,0.45)]'
                     : 'border-[#25282D] bg-[#111316]/90 hover:border-[#64748B] hover:bg-[#171A1F]'
