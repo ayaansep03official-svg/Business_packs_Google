@@ -60,7 +60,7 @@ function CategoryCard({ category, idx }: { category: CategoryInfo; idx: number }
         onMouseLeave={onLeave}
         style={isFine ? { rotateX, rotateY, y } : undefined}
         onClick={() => navigateShop({ category: category.id, newOnly: false })}
-        className="group relative flex h-[270px] sm:h-[290px] w-full flex-col justify-end overflow-hidden rounded-2xl border border-[#25282D] bg-[#111316] text-left transition-colors duration-300 hover:border-[#64748B]/70 cursor-pointer will-change-transform"
+        className="group relative flex h-[270px] sm:h-[290px] w-full flex-col justify-end overflow-hidden rounded-md border border-[#25282D] bg-[#111316] text-left transition-colors duration-300 hover:border-[#64748B]/70 cursor-pointer will-change-transform"
       >
         <div className="absolute inset-0 overflow-hidden">
           {category.image ? (
@@ -117,11 +117,11 @@ export default function CategorySection() {
       <ScrollReveal>
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="font-mono text-xs tracking-[0.2em] text-[#B8C7D9]/85 uppercase">
-              Curated Worlds
+            <p className="nx-editorial-kicker">
+              Shop by discipline
             </p>
             <h2 className="font-display mt-3 text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold tracking-[-0.02em] text-[#F5F5F5]">
-              Explore by Category
+              Find your corner of NEXORA
             </h2>
           </div>
           <button

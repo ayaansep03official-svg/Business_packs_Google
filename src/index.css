@@ -2,9 +2,9 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
   --color-obsidian: #090A0C;
   --color-charcoal: #111316;
@@ -12,7 +12,7 @@
   --color-surface-elevated: #171A1F;
   --color-hairline: #25282D;
   --color-silver: #B8C7D9;
-  --color-highlight: #64748B;
+  --color-highlight: #C6A174;
   --color-ink: #F5F5F5;
   --color-muted: #92969E;
 }
@@ -58,12 +58,12 @@
   mask-image: radial-gradient(ellipse 68% 58% at 50% 45%, black 18%, transparent 78%);
 }
 
-/* Refined obsidian glassmorphism */
+/* Opaque navigation surface: clear hierarchy without a glass-everywhere effect. */
 .nexora-glass {
-  background: rgba(17, 19, 22, 0.82);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border-color: #25282D;
+  background: rgba(10, 11, 13, 0.96);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-color: #303136;
 }
 
 .nexora-canvas-hud {
@@ -106,4 +106,43 @@
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+
+/* NEXORA editorial system: small print, deliberate spacing, and one restrained warm accent. */
+.nx-editorial-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: #C6A174;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.nx-editorial-kicker::before {
+  width: 1.45rem;
+  height: 1px;
+  flex: 0 0 auto;
+  background: currentColor;
+  content: "";
+}
+
+.nx-editorial-frame {
+  border: 1px solid rgba(197, 190, 177, 0.16);
+  border-radius: 6px;
+}
+
+@media (max-width: 640px) {
+  .nx-editorial-kicker {
+    font-size: 0.62rem;
+    letter-spacing: 0.11em;
+  }
+
+  .nx-editorial-kicker::before {
+    width: 1.1rem;
+  }
 }

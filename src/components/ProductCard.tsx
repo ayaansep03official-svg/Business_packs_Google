@@ -95,7 +95,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
             ? { rotateX, rotateY, y, transformStyle: 'preserve-3d' }
             : undefined
         }
-        className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#25282D] bg-[#111316] transition-colors duration-200 hover:border-[#64748B]/70 hover:shadow-[0_22px_52px_rgba(0,0,0,0.6)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8C7D9]/55 will-change-transform"
+        className="group relative flex h-full flex-col overflow-hidden rounded-md border border-[#25282D] bg-[#111316] transition-colors duration-200 hover:border-[#64748B]/70 hover:shadow-[0_22px_52px_rgba(0,0,0,0.6)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8C7D9]/55 will-change-transform"
       >
         {/* Dynamic Cursor-Following Spotlight Glare */}
         {isFine && (
@@ -107,7 +107,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
         )}
 
         {/* Image Container */}
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#0E1013]">
+        <div className="relative aspect-[5/4] w-full overflow-hidden bg-[#0E1013]">
           <ProductVisual
             image={product.image}
             visualType={product.visualType}
@@ -192,7 +192,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
               type="button"
               whileTap={{ scale: 0.92 }}
               onClick={handleQuickAdd}
-              className={`relative z-30 inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-medium transition-all duration-200 cursor-pointer whitespace-nowrap shrink-0 ${
+              className={`relative z-30 inline-flex h-9 items-center gap-1.5 rounded-sm px-3.5 text-xs font-medium transition-all duration-200 cursor-pointer whitespace-nowrap shrink-0 ${
                 justAdded
                   ? 'bg-[#B8C7D9]/20 text-[#F5F5F5] border border-[#B8C7D9]/55'
                   : 'border border-[#25282D] bg-[#171A1F] text-[#F5F5F5] hover:border-[#F5F5F5] hover:bg-[#F5F5F5] hover:text-[#090A0C]'

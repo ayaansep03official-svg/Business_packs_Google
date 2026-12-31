@@ -75,6 +75,7 @@ export default function ShopView() {
           </button>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
+              <p className="nx-editorial-kicker mb-3">NEXORA / Catalogue</p>
               <h1 className="font-display text-[clamp(2rem,3.6vw,3rem)] font-semibold tracking-[-0.025em] text-[#F5F5F5]">
                 {activeCategoryName}
               </h1>
@@ -116,7 +117,7 @@ export default function ShopView() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search products by name..."
                 aria-label="Search products"
-                className="h-11 w-full rounded-xl border border-[#25282D] bg-[#111316] pr-9 pl-10 text-sm text-[#F5F5F5] placeholder:text-[#64748B] transition-colors focus:border-[#B8C7D9]/60 focus:outline-none"
+                className="h-11 w-full rounded-md border border-[#25282D] bg-[#111316] pr-9 pl-10 text-sm text-[#F5F5F5] placeholder:text-[#64748B] transition-colors focus:border-[#B8C7D9]/60 focus:outline-none"
               />
               {searchQuery && (
                 <button
@@ -135,7 +136,7 @@ export default function ShopView() {
               <button
                 type="button"
                 onClick={() => setOnlyNewArrivals(!onlyNewArrivals)}
-                className={`inline-flex h-11 items-center rounded-xl border px-4 text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                className={`inline-flex h-11 items-center rounded-md border px-4 text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
                   onlyNewArrivals
                     ? 'border-[#B8C7D9]/60 bg-[#171A1F] text-[#F5F5F5]'
                     : 'border-[#25282D] bg-[#111316] text-[#92969E] hover:border-[#64748B] hover:text-[#F5F5F5]'
@@ -150,7 +151,7 @@ export default function ShopView() {
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value as SortOption)}
                   aria-label="Sort products"
-                  className="h-11 appearance-none rounded-xl border border-[#25282D] bg-[#111316] pr-9 pl-9 text-xs font-medium text-[#F5F5F5] focus:border-[#B8C7D9]/60 focus:outline-none cursor-pointer"
+                  className="h-11 appearance-none rounded-md border border-[#25282D] bg-[#111316] pr-9 pl-9 text-xs font-medium text-[#F5F5F5] focus:border-[#B8C7D9]/60 focus:outline-none cursor-pointer"
                 >
                   <option value="featured" className="bg-[#111316]">Sort: Featured</option>
                   <option value="popularity" className="bg-[#111316]">Sort: Most Popular</option>
@@ -167,7 +168,7 @@ export default function ShopView() {
             <button
               type="button"
               onClick={() => setSelectedCategory('all')}
-              className={`rounded-lg px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+              className={`rounded-sm px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                 selectedCategory === 'all'
                   ? 'border border-[#B8C7D9]/60 bg-[#171A1F] text-[#F5F5F5]'
                   : 'border border-[#25282D] bg-[#111316]/60 text-[#92969E] hover:text-[#F5F5F5] hover:border-[#64748B]'
@@ -183,7 +184,7 @@ export default function ShopView() {
                   key={cat.id}
                   type="button"
                   onClick={() => setSelectedCategory(cat.id)}
-                  className={`rounded-lg px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                  className={`rounded-sm px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                     active
                       ? 'border border-[#B8C7D9]/60 bg-[#171A1F] text-[#F5F5F5]'
                       : 'border border-[#25282D] bg-[#111316]/60 text-[#92969E] hover:text-[#F5F5F5] hover:border-[#64748B]'
@@ -204,7 +205,7 @@ export default function ShopView() {
             ))}
           </div>
         ) : (
-          <div className="mt-16 flex flex-col items-center justify-center rounded-2xl border border-[#25282D] bg-[#111316] px-6 py-20 text-center">
+          <div className="mt-16 flex flex-col items-center justify-center rounded-md border border-[#25282D] bg-[#111316] px-6 py-20 text-center">
             <Search className="h-8 w-8 text-[#64748B]" />
             <h2 className="font-display mt-4 text-xl font-semibold text-[#F5F5F5]">
               No matching products found
