@@ -48,7 +48,7 @@ export default function Footer() {
                   y="1.5"
                   width="25"
                   height="25"
-                  rx="6"
+                  rx="2"
                   fill="rgba(184,199,217,0.06)"
                   stroke="url(#nxFootLogo)"
                   strokeWidth="1.5"
@@ -67,8 +67,8 @@ export default function Footer() {
               </span>
             </button>
             <p className="mt-4 max-w-[34ch] text-sm leading-relaxed text-[#92969E]">
-              The Future of Shopping. Precision hardware, spatial acoustics, and modern essentials
-              built for people who live beyond the ordinary.
+              A considered collection of listening gear, personal tech, and useful objects.
+              
             </p>
 
             {/* Social Icons */}
@@ -189,14 +189,14 @@ export default function Footer() {
           {/* Newsletter Column */}
           <div className="lg:col-span-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#F5F5F5]">
-              Private Releases
+              Studio dispatches
             </h3>
             <p className="mt-4 text-sm text-[#92969E]">
-              Receive quiet dispatches for limited hardware drops and spatial studio editions.
+              Occasional notes on new releases, material choices, and the thinking behind each object.
             </p>
 
             {newsletterEmail ? (
-              <div className="mt-5 flex items-center gap-2.5 rounded-2xl border border-[#25282D] bg-[#111316] px-4 py-3.5 text-sm text-[#B8C7D9]">
+              <div className="mt-5 flex items-center gap-2.5 rounded-md border border-[#25282D] bg-[#111316] px-4 py-3.5 text-sm text-[#B8C7D9]">
                 <Check className="h-4 w-4 shrink-0" />
                 <span className="truncate">Subscribed: {newsletterEmail}</span>
               </div>
@@ -211,14 +211,14 @@ export default function Footer() {
                     onChange={(e) => setEmailInput(e.target.value)}
                     placeholder="you@domain.com"
                     aria-label="Email address for newsletter"
-                    className="h-11 w-full rounded-full border border-[#25282D] bg-[#111316] pr-4 pl-10 text-sm text-[#F5F5F5] placeholder:text-[#64748B] focus:border-[#B8C7D9]/60 focus:outline-none"
+                    className="h-11 w-full rounded-md border border-[#25282D] bg-[#111316] pr-4 pl-10 text-sm text-[#F5F5F5] placeholder:text-[#64748B] focus:border-[#B8C7D9]/60 focus:outline-none"
                   />
                 </div>
                 <MagneticButton strength={0.2}>
                   <button
                     type="submit"
                     aria-label="Subscribe"
-                    className="inline-flex h-11 items-center gap-1.5 rounded-full bg-[#F5F5F5] px-5 text-xs font-semibold text-[#090A0C] transition-colors hover:bg-[#B8C7D9] cursor-pointer whitespace-nowrap shrink-0"
+                    className="inline-flex h-11 items-center gap-1.5 rounded-sm bg-[#F5F5F5] px-5 text-xs font-semibold text-[#090A0C] transition-colors hover:bg-[#B8C7D9] cursor-pointer whitespace-nowrap shrink-0"
                   >
                     Join
                     <ArrowRight className="h-3.5 w-3.5" />
@@ -232,7 +232,7 @@ export default function Footer() {
         {/* Bottom Copyright Row */}
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-[#25282D] pt-6 text-xs text-[#64748B] sm:flex-row">
           <p>© {new Date().getFullYear()} NEXORA. All rights reserved.</p>
-          <p>Designed for immersive spatial commerce.</p>
+          <p>Objects worth keeping.</p>
         </div>
       </div>
     </footer>
